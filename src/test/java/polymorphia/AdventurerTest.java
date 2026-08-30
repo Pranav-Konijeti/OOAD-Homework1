@@ -13,4 +13,10 @@ public class AdventurerTest {
         assertEquals("Bilbo", bilbo.getName());
         assertEquals(5.0, bilbo.getHealth());
     }
+    @Test
+    void testFight(){
+        Adventurer bilbo = new Adventurer("Bilbo", 5.0);
+        Creature monter = new Creature("monter",3.0);
+        assertEquals(true, bilbo.fight(monter));
+    }
 }

@@ -10,6 +10,12 @@ public class Adventurer {
         this.name = name;
         this.health = initialHealth;
     }
+    public String getName(){
+        return name;
+    }
+    public double getHealth(){
+        return health;
+    }
     // In case you want to add a random aspect to the fight, here is how you can generate random numbers
     //    static Random rand = new Random();
     //    int value = rand.nextInt(6) + 1;  // This generates a value between 1 and 6, inclusive
@@ -25,6 +31,6 @@ public class Adventurer {
     public boolean fight(Creature foe) {
         // TODO: Implement the fight logic here
         // This is just a placeholder implementation. You should replace it with your own logic.
-        return false;
+        return foe.getHealth() < health;
     }
 }

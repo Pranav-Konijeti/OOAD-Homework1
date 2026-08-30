@@ -11,7 +11,7 @@ the four pillars of OO:
 
 ## Homework 1
 
-    Enter Name: ___________________________________
+    Enter Name: Pranav Konijeti
 
 * Get all the existing tests to pass
 * Write one extra test that tests a fight between the adventurer and the creature. You can implement this in any fashion you like.
@@ -20,6 +20,7 @@ the four pillars of OO:
 ![DebuggingScreenshotExample.jpg](images/DebuggingScreenshotExample.jpg)
 
 * Add the screenshot to your README.md file.
+![Fight test stopped at a breakpoint](images/DebugScreenshot.png)
 * Submit your homework to Canvas by submitting your GitHub repository URL.
 
 
